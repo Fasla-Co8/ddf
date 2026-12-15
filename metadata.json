@@ -1,0 +1,6 @@
+{
+  "name": "Code Force — تسجيل البراندات",
+  "description": "صفحة تسجيل البراندات للحصول على موقع إلكتروني مجاني من Code Force مع تحمّل التكاليف التشغيلية فقط.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
